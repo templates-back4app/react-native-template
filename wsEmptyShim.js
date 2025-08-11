@@ -1,0 +1,2 @@
+// wsEmptyShim.js
+module.exports = {};
