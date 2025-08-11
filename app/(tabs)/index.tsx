@@ -1,7 +1,9 @@
 import 'react-native-get-random-values';
 import React, { useState } from 'react';
 import { View, Text, TouchableOpacity, ActivityIndicator, Image } from 'react-native';
-import Parse from 'parse/react-native';
+//import Parse from 'parse/react-native';
+import Parse from 'parse/react-native.js';
+
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
 // Initialize Parse only once
